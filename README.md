@@ -1,4 +1,5 @@
-# Student Academic Support and Early-Intervention System
+# EDUPULSE
+**Student Academic Analytics and Support System**
 
 A role-based academic-support and early-intervention decision-support system
 that helps faculty advisors identify students who may benefit from timely
